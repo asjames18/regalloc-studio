@@ -1,0 +1,5 @@
+solvers/fast_pbqp
+__pycache__/
+*.pyc
+results.json
+preview.png
